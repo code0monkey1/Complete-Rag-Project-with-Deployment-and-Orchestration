@@ -1,0 +1,14 @@
+Collecting fastapi
+  Using cached fastapi-0.128.0-py3-none-any.whl.metadata (30 kB)
+Collecting uvicorn
+  Using cached uvicorn-0.40.0-py3-none-any.whl.metadata (6.7 kB)
+Collecting chromadb
+  Using cached chromadb-1.4.1-cp39-abi3-macosx_10_12_x86_64.whl.metadata (7.2 kB)
+Collecting ollama
+  Using cached ollama-0.6.1-py3-none-any.whl.metadata (4.3 kB)
+Collecting package
+  Downloading package-0.1.1.tar.gz (13 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
